@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Takyma Investment Pioneer - Portafolio de Proyectos</title>
+    <style>
+        :root {
+            --gold: #c5a059;
+            --dark-bg: #0a0a0a;
+            --text-gray: #a0a0a0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--dark-bg);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .container {
+            text-align: center;
+            padding: 2rem;
+            max-width: 900px;
+        }
+
+        .logo {
+            width: 200px;
+            margin-bottom: 2rem;
+            transition: transform 0.3s ease;
+        }
+
+        .logo:hover {
+            transform: scale(1.05);
+        }
+
+        h1 {
+            letter-spacing: 4px;
+            font-weight: 300;
+            margin-bottom: 0.5rem;
+            text-transform: uppercase;
+        }
+
+        .subtitle {
+            color: var(--gold);
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            letter-spacing: 2px;
+        }
+
+        .links-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            width: 100%;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(197, 160, 89, 0.2);
+            padding: 2rem;
+            text-decoration: none;
+            color: white;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        .card:hover {
+            background: rgba(197, 160, 89, 0.1);
+            border-color: var(--gold);
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin: 0;
+            color: var(--gold);
+            text-transform: uppercase;
+            font-size: 0.9rem;
+            letter-spacing: 1px;
+        }
+
+        .card p {
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            margin-top: 10px;
+        }
+
+        footer {
+            margin-top: auto;
+            padding: 2rem;
+            font-size: 0.8rem;
+            color: var(--text-gray);
+            letter-spacing: 1px;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            .links-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <!-- CORRECCIÓN: Se usa una imagen de marcador de posición. 
+             Para tu logo, reemplaza la URL con "TAKYMA_INVESTMENT_PIONEER.png" 
+             y asegúrate de que el archivo esté en la misma carpeta. -->
+        <img src="https://via.placeholder.com/200x100.png?text=TAKYMA+LOGO" alt="Takyma Logo" class="logo">
+        
+        <h1>TAKYMA</h1>
+        <p class="subtitle">INVESTMENT PIONEER</p>
+
+        <div class="links-grid">
+            <!-- CORRECCIÓN: Texto actualizado para la primera tarjeta -->
+            <a href="https://webtakinves.netlify.app" target="_blank" class="card">
+                <h3>webtakinves</h3>
+                <p>Promotor de los proyectos</p>
+            </a>
+
+            <!-- CORRECCIÓN: Texto actualizado para la segunda tarjeta -->
+            <a href="https://ellegadodelaporcada.netlify.app" target="_blank" class="card">
+                <h3>El Legado de la Porcada es el proyecto que presentamos</h3>
+            </a>
+
+            <!-- CORRECCIÓN: Texto actualizado para la tercera tarjeta -->
+            <a href="https://developmentlaporcada.netlify.app" target="_blank" class="card">
+                <h3>Developmentlaporcada</h3>
+                <p>relacion detallada del proyecto</p>
+            </a>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2025 TAKYMA INVESTMENT PIONEER. Todos los derechos reservados.
+    </footer>
+
+</body>
+</html>
